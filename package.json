@@ -1,0 +1,22 @@
+{
+  "name": "esrijsontogeojson",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Oscar Tison",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@arcgis/core": "^4.33.14",
+    "@arcgis/map-components": "^4.33.24"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
